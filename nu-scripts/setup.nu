@@ -148,9 +148,7 @@ export def install-apps [] {
     if (is-windows) {
       winget install --id mozilla.firefox --interactive
     } else {
-      print "To install the Firefox .deb package, consult Mozilla's documentation:"
-      print https://support.mozilla.org/en-US/kb/install-firefox-linux
-      start https://support.mozilla.org/en-US/kb/install-firefox-linux
+      curl https://linux.firefox.com/ | bash
     }
   }
 
