@@ -660,6 +660,7 @@ export def install-extensions [] {
     code --install-extension pflannery.vscode-versionlens
     code --install-extension pkief.material-icon-theme
     code --install-extension rust-lang.rust-analyzer
+    code --install-extension stefanhaller.vscode-lazygit
     code --install-extension thenuprojectcontributors.vscode-nushell-lang
   }
 
